@@ -12,3 +12,8 @@ UI Prototype:
 ![Homescreen](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/8805d799-0955-4bbc-9e37-849f3bae123c)
 
 ![Breed profile](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/4d2173df-2045-4743-8c8f-9755328a0f55)
+
+![image](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/0ecc5059-61a7-4a60-b16c-13de20ae0306)
+
+![image](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/607b9ab5-00fa-41b6-ba22-dc3822e810dc)
+
