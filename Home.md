@@ -15,19 +15,22 @@ UI Prototype:
 
 Project Description
 Welcome, Login, and Signup Pages
-
-This project encompasses the development of a user-friendly application featuring welcome, login, and signup functionalities. The interface includes intuitive elements such as labels, text fields, and buttons for seamless navigation. Utilizing Swift, we've established outlets and actions to facilitate dynamic interactions between the interface and backend functionality.
-Features:
-Welcome Page: A visually appealing introduction to the application.
-Login Page: Created basic UI and completed auto layout.
-Signup Page: Created basic UI and completed auto layout.
+This project encompasses the development of a user-friendly application featuring welcome, login, and signup functionalities. The interface includes intuitive elements such as labels, text fields, and buttons for seamless navigation. Utilizing Swift, we've established outlets and actions to facilitate dynamic interactions between the interface and backend functionality.   
+Features:  
+Welcome Page: A visually appealing introduction to the application.  
+Login Page: Created basic UI and completed auto layout.  
+Signup Page: Created basic UI and completed auto layout.  
 
 
 ![image](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/0ecc5059-61a7-4a60-b16c-13de20ae0306)
 
 ![image](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/607b9ab5-00fa-41b6-ba22-dc3822e810dc)
+
+
 ![commit-1](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/143119940/372f07c5-0fad-4c3b-a670-ecc0bf96bf04)
+
 ![commit-2](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/143119940/35c7c224-4fe9-4c26-808d-cd03702d0c60)
+
 ![commit-3](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/143119940/68f9e458-665f-4f86-9fb3-394bbd62c6ac)
 
 
