@@ -13,8 +13,8 @@ UI Prototype:
 
 ![Breed profile](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/157548017/4d2173df-2045-4743-8c8f-9755328a0f55)
 
-Project Description
-Welcome, Login, and Signup Pages
+Project Description   
+Welcome, Login, and Signup Pages   
 This project encompasses the development of a user-friendly application featuring welcome, login, and signup functionalities. The interface includes intuitive elements such as labels, text fields, and buttons for seamless navigation. Utilizing Swift, we've established outlets and actions to facilitate dynamic interactions between the interface and backend functionality.   
 Features:  
 Welcome Page: A visually appealing introduction to the application.  
