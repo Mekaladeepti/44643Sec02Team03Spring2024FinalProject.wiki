@@ -92,7 +92,11 @@ Interactive Feedback: Users will now be greeted with a pleasant sound upon openi
 
 
 Pet Adoption App is a cutting-edge mobile application designed to provide users with a seamless and intuitive experience. We've recently undergone a significant UI overhaul, revamping our login, signup, and welcome pages to enhance usability and aesthetics.
-
+Project Description:
+we have changed the login welcome and signup pages for adding new features in the UI
+We have created a GIFImage view class subclass of UIImage View , outlets for login button added extension for Ui image.
+And also changed the view controller for new look.
+Modification the errors in the Page indicator.
 
 
 ![image](https://github.com/Mekaladeepti/44643Sec02Team03Spring2024FinalProject/assets/143119940/15f4e94b-6a6a-4387-a523-4d4e220a7aa4)
